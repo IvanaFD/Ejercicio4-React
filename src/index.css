@@ -1,20 +1,22 @@
 :root {
-  --color-bg: #B6EBD1;
+  --color-bg: #ccebdc;
   --color-card: #EBE8A0;
-  --color-btn: #BBECF4;
+  --color-btn: #ffe3e1;
   --color-extra: #ECF2EA;
   --color-text: #1f2937;
   --color-text-muted: #4b5563;
+  --color-search-bar: #dbf3e8;
   --color-border: rgba(0, 0, 0, 0.08);
 }
 
 [data-theme="dark"] {
   --color-bg: #1f2937;
   --color-card: #374151;
-  --color-btn: #BBECF4;
+  --color-btn: #ffe3e1;
   --color-extra: #4b5563;
   --color-text: #f9fafb;
   --color-text-muted: #d1d5db;
+  --color-search-bar: #363d55;
   --color-border: rgba(255, 255, 255, 0.08);
 }
 

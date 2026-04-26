@@ -1,0 +1,48 @@
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.75rem 2rem;
+  background-color: var(--color-extra);
+  border-bottom: 1px solid var(--color-border);
+}
+
+.navbar-logo img {
+  display: block;
+}
+
+.navbar-center {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+}
+
+
+.navbar-search {
+  padding: 0.4rem 0.75rem;
+  border: 1px solid var(--color-border);
+  border-radius: 6px;
+  background-color: var(--color-search-bar);
+  color: var(--color-text);
+  font-size: 0.9rem;
+  outline: none;
+}
+
+.navbar-search:focus {
+  border-color: var(--color-btn);
+}
+
+.navbar-theme-btn {
+  padding: 0.4rem 1rem;
+  border: none;
+  border-radius: 6px;
+  background-color: var(--color-btn);
+  color: var(--color-text);
+  cursor: pointer;
+  font-weight: 500;
+  transition: opacity 0.2s;
+}
+
+.navbar-theme-btn:hover {
+  opacity: 0.8;
+}
