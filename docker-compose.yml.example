@@ -1,0 +1,14 @@
+services:
+  app:
+    build: .
+    container_name: cat-search
+    ports:
+      - "5173:5173"
+      - "4173:4173"
+    volumes:
+      - .:/app
+      - /app/node_modules
+    environment:
+      - NODE_ENV=development
+    env_file:
+      - .env
