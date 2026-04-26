@@ -8,11 +8,11 @@ function NavLinks() {
     <>
         <Link to="/" className="navbar-link">
             <House size={18} />
-            Home
+            Inicio
         </Link>
         <Link to="/breeds" className="navbar-link">
             <Cat size={18} />
-            Cats
+            Gatos
         </Link>
         </>
     )

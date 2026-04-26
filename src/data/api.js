@@ -18,3 +18,12 @@ export async function getBreedById(id) {
 export function getBreedImageUrl(referenceImageId) {
     return `https://cdn2.thecatapi.com/images/${referenceImageId}.jpg`
 }
+
+export async function getRandomImages(limit = 12) {
+    const res = await fetch(
+        `${BASE_URL}/images/search?limit=${limit}&mime_types=jpg,png`,
+        { headers }
+    )
+    if (!res.ok) throw new Error('Error fetching images')
+    return res.json()
+}
