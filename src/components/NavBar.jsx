@@ -7,7 +7,7 @@ function NavBar() {
     return (
         <nav className="navbar">
             <Link to="/" className="navbar-logo">
-            <img src="/logo.png" alt="Cat Explorer" height="60" />
+            <img src="/icon.png" alt="Cat Explorer" height="60" />
             </Link>
 
 
