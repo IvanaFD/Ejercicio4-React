@@ -1,5 +1,6 @@
 import { Link } from 'react-router-dom'
 import { getBreedImageUrl } from '../data/api'
+import PropTypes from 'prop-types'
 import './BreedCard.css'
 
 function BreedCard({ breed }) {
@@ -18,5 +19,16 @@ function BreedCard({ breed }) {
     </Link>
   )
 }
+
+BreedCard.propTypes = {
+  breed: PropTypes.shape({
+    id: PropTypes.string.isRequired,
+    name: PropTypes.string.isRequired,
+    origin: PropTypes.string,
+    description: PropTypes.string,
+    reference_image_id: PropTypes.string,
+  }).isRequired,
+}
+
 
 export default BreedCard

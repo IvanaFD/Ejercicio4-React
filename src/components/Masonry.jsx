@@ -1,3 +1,4 @@
+import PropTypes from 'prop-types'
 import './Masonry.css'
 
 function Masonry({ images }) {
@@ -14,6 +15,15 @@ function Masonry({ images }) {
         ))}
         </div>
     )
+}
+
+Masonry.propTypes = {
+    images: PropTypes.arrayOf(
+        PropTypes.shape({
+            id: PropTypes.string.isRequired,
+            url: PropTypes.string.isRequired,
+        })
+    ).isRequired,
 }
 
 export default Masonry

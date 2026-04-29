@@ -1,3 +1,5 @@
+import PropTypes from 'prop-types'
+
 function SearchBar({ value, onChange, placeholder = 'Buscar raza...' }) {
     return (
     <input
@@ -9,5 +11,12 @@ function SearchBar({ value, onChange, placeholder = 'Buscar raza...' }) {
     />
     )
     }
+
+    SearchBar.propTypes = {
+    value: PropTypes.string,
+    onChange: PropTypes.func,
+    placeholder: PropTypes.string,
+    }
+
 
 export default SearchBar
