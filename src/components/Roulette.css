@@ -1,0 +1,89 @@
+.roulette-section {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 3rem 0;
+  background-color: var(--color-extra);
+  border-radius: 10px;
+  box-shadow: 0 4px 24px rgba(0, 0, 0, 0.1);
+}
+
+.roulette-title {
+  font-size: 1.5rem;
+  font-weight: 700;
+}
+
+.roulette-subtitle {
+  color: var(--color-text-muted);
+  margin-bottom: 1rem;
+}
+
+.roulette-container {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  
+}
+
+.roulette-pointer {
+  font-size: 1.5rem;
+  color: var(--color-text);
+  margin-bottom: -0.5rem;
+  z-index: 2;
+}
+
+.roulette-wheel {
+  width: 220px;
+  height: 220px;
+  border-radius: 50%;
+  background: conic-gradient(
+    #BBECF4 0deg 45deg,
+    #f5f4c7 45deg 90deg,
+    #c2edd9 90deg 135deg,
+    #fce1e1 135deg 180deg,
+    #BBECF4 180deg 225deg,
+    #f5f4c7 225deg 270deg,
+    #c2edd9 270deg 315deg,
+    #fce1e1 315deg 360deg
+  );
+  border: 5px solid white;
+  box-shadow: 0 4px 24px rgba(0, 0, 0, 0.5);
+  cursor: pointer;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: opacity 0.2s;
+}
+
+.roulette-wheel:hover {
+  opacity: 0.9;
+}
+
+.roulette-wheel.spinning {
+  animation: spin 2.2s cubic-bezier(0.17, 0.67, 0.12, 1) forwards;
+  cursor: not-allowed;
+}
+
+@keyframes spin {
+  0%   { transform: rotate(0deg); }
+  100% { transform: rotate(1260deg); }
+}
+
+.roulette-center {
+  width: 70px;
+  height: 70px;
+  border-radius: 50%;
+  background-color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+  font-size: 0.9rem;
+  color: #1f2937;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+  z-index: 1;
+  text-align: center;
+}
