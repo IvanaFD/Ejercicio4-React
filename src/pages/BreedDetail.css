@@ -5,17 +5,19 @@
 .breed-detail-back {
   display: inline-block;
   margin-bottom: 1.5rem;
-  color: var(--color-text-muted);
+  color: var(--color-text);
   text-decoration: none;
   font-size: 15px;
-  background-color: var(--color-extra);
+  background-color: var(--color-btn);
   border-radius: 10px;
   padding: 5px 10px;
 }
 
 .breed-detail-back:hover {
-  color: var(--color-text);
-  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.1);
+  opacity: 0.8;
+  background-color: #f9b1bb;
+  color: #fff;
+  
   
 }
 
@@ -55,14 +57,15 @@
 }
 
 .breed-detail-origin {
-  font-size: 0.9rem;
+  font-size: 1rem;
   color: var(--color-text-muted);
+  font-weight: 500;
 }
 
 .breed-detail-desc {
   line-height: 1.6;
   font-size: 1.2rem;
-  color: var(--color-text-muted);
+  color: var(--color-text);
 }
 
 .breed-detail-tags {

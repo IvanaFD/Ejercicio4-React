@@ -8,6 +8,7 @@
 .masonry-item {
   border-radius: 16px;
   overflow: hidden;
+  box-shadow: 0 4px 24px rgba(0, 0, 0, 0.4);
 }
 
 .masonry-item img {
@@ -15,6 +16,7 @@
   height: 100%;
   object-fit: cover;
   display: block;
+  
 }
 
 .masonry-item:nth-child(1) { grid-column: span 2; }
