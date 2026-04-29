@@ -49,7 +49,7 @@
     #fce1e1 315deg 360deg
   );
   border: 5px solid white;
-  box-shadow: 0 4px 24px rgba(0, 0, 0, 0.5);
+  box-shadow: 0 4px 24px var(--color-shadow);
   cursor: pointer;
   position: relative;
   display: flex;
@@ -83,7 +83,7 @@
   font-weight: 700;
   font-size: 0.9rem;
   color: #1f2937;
-  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+  box-shadow: 0 2px 8px var(--color-shadow);
   z-index: 1;
   text-align: center;
 }

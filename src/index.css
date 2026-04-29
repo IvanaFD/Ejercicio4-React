@@ -2,6 +2,7 @@
   --color-bg: #ebf8e6;
   --color-card: #fcfacf;
   --color-btn: #ffe3e1;
+  --color-btn-hover: #f9b1bb;
   --color-extra: #f8ffea;
   --color-text: #1f2937;
   --color-text-muted: #84888d;
@@ -13,23 +14,30 @@
   --color-notfound: #EDE590;
   --color-notfound2: #B0E7CB;
   --color-notfound3: #f3c1cb;
+  --color-toggle-bg: #e9eae8;
+  --color-toggle-thumb: #d0928d;
+  --color-shadow: rgba(0, 0, 0, 0.5);
 }
 
 [data-theme="dark"] {
   --color-bg: #1f2937;
   --color-card: #374151;
-  --color-btn: #ffe3e1;
+  --color-btn: #cc8580;
+  --color-btn-hover: #b14c4c;
   --color-extra: #4b5563;
   --color-text: #f9fafb;
   --color-text-muted: #d1d5db;
   --color-search-bar: #363d55;
-  --color-tag: #4b5563;
-  --color-tag-2: #4b5563;
+  --color-tag: #457284;
+  --color-tag-2: #584b63;
   --color-navbar: #4b5563;
-  --color-border: rgba(255, 255, 255, 0.08);
-  --color-notfound: #c5c190;
-  --color-notfound2: #bfdacc;
-  --color-notfound3: #f3c1cb;
+  --color-border: rgba(134, 122, 122, 0.08);
+  --color-notfound: #f2eec2;
+  --color-notfound2: #c0efd7;
+  --color-notfound3: #f0d5da;
+  --color-toggle-bg: #1f2937;
+  --color-toggle-thumb: #c7bfbe;
+  --color-shadow: rgba(125, 116, 116, 0.5);
 }
 
 * {
