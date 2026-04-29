@@ -50,6 +50,8 @@
 
 .btn-primary:hover {
   opacity: 0.8;
+  background-color: #f9b1bb;
+  color: #fff;
 }
 
 .home-masonry {

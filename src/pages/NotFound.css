@@ -3,8 +3,8 @@
   flex-direction: column;
   align-items: center;
   justify-content: center;
-  min-height: 60vh;
-  gap: 1rem;
+  min-height: 80vh;
+  gap: 0.1rem;
   text-align: center;
 }
 
@@ -20,11 +20,57 @@
 }
 
 .notfound-link {
-  margin-top: 0.5rem;
-  padding: 0.5rem 1.5rem;
+  margin-top: 2rem;
+  padding: 0.5rem 1rem;
   background-color: var(--color-btn);
   color: var(--color-text);
   border-radius: 8px;
   text-decoration: none;
   font-weight: 500;
 }
+
+.notfound-link:hover {
+  background-color: #f9b1bb;
+  color: #fff;
+}
+
+.notfound img {
+  margin-top: 20px;
+
+}
+
+.large-404 {
+  font-size: 200px; 
+  font-weight: bold;
+  display: flex;
+  margin-bottom: -20px;
+  align-items: center; 
+}
+
+.digit-4 { color: var(--color-notfound); }
+.digit-0 { color: var(--color-notfound2); }
+.digit-4-2 { color: var(--color-notfound3); }
+
+/* Animación sutil para mayor impacto */
+@keyframes shake {
+  0% { transform: translateY(0); }
+  50% { transform: translateY(-10px); }
+  100% { transform: translateY(0); }
+}
+
+.large-404 span {
+  display: inline-block;
+  animation: shake 2s infinite;
+  -webkit-text-stroke: 4px var(--color-text-muted); 
+  paint-order: stroke fill; 
+}
+
+
+.digit-0 { animation-delay: 0.2s; }
+.digit-4-2 { animation-delay: 0.4s; }
+
+h2 {
+  font-size: 2rem;
+  margin-top: 0;
+}
+
