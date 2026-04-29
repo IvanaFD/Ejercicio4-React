@@ -1,12 +1,13 @@
 import { Link} from 'react-router-dom'
 import NavLinks from './NavLinks'
-import './NavBar.css'
 import BreedSearch from './BreedSearch'
+import ThemeToggle from './ThemeToggle'
+import './NavBar.css'
 
 function NavBar() {
-
     
-
+    
+    
     return (
         <nav className="navbar">
             <Link to="/" className="navbar-logo">
@@ -19,7 +20,8 @@ function NavBar() {
                 <BreedSearch />
             </div>
 
-            <button className="navbar-theme-btn">Modo oscuro</button>
+            <ThemeToggle />
+
         </nav>
     ) 
 }
