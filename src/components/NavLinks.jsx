@@ -1,6 +1,6 @@
 import { Link } from 'react-router-dom'
 import { House, Cat } from 'lucide-react'
-import './NavLinks.css'
+import '../styles/NavLinks.css'
 
 
 function NavLinks() {

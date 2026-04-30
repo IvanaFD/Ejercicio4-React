@@ -2,7 +2,7 @@ import { Link} from 'react-router-dom'
 import NavLinks from './NavLinks'
 import BreedSearch from './BreedSearch'
 import ThemeToggle from './ThemeToggle'
-import './NavBar.css'
+import '../styles/NavBar.css'
 
 function NavBar() {
     

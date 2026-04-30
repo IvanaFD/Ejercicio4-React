@@ -2,7 +2,7 @@ import { useEffect, useState } from 'react'
 import { useSearchParams } from 'react-router-dom'
 import { getBreeds } from '../data/api'
 import BreedCard from '../components/BreedCard'
-import './BreedList.css'
+import '../styles/BreedList.css'
 
 function BreedList() {
   const [breeds, setBreeds] = useState([])

@@ -2,7 +2,7 @@ import { useState, useEffect } from 'react'
 import { useNavigate } from 'react-router-dom'
 import { getBreeds } from '../data/api'
 import {  Cat } from 'lucide-react'
-import './Roulette.css'
+import '../styles/Roulette.css'
 
 function Roulette() {
   const [breeds, setBreeds] = useState([])

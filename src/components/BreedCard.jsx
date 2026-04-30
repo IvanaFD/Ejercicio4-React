@@ -1,7 +1,7 @@
 import { Link } from 'react-router-dom'
 import { getBreedImageUrl } from '../data/api'
 import PropTypes from 'prop-types'
-import './BreedCard.css'
+import '../styles/BreedCard.css'
 
 function BreedCard({ breed }) {
   const imageUrl = breed.reference_image_id

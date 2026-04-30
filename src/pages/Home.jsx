@@ -2,7 +2,7 @@ import { useEffect, useState } from 'react'
 import { Link } from 'react-router-dom'
 import Masonry from '../components/Masonry'
 import { getRandomImages } from '../data/api'
-import './Home.css'
+import '../styles/Home.css'
 import Roulette from '../components/Roulette'
 
 function Home() {

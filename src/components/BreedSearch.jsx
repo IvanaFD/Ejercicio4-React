@@ -1,7 +1,7 @@
 import { useState, useEffect, useRef } from 'react'
 import { useNavigate } from 'react-router-dom'
 import { getBreeds, getBreedImageUrl } from '../data/api'
-import './BreedSearch.css'
+import '../styles/BreedSearch.css'
 
 function BreedSearch() {
     const [query, setQuery] = useState('')

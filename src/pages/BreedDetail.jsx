@@ -1,7 +1,7 @@
 import { useEffect, useState } from 'react'
 import { useParams, Link } from 'react-router-dom'
 import { getBreedById, getBreedImageUrl } from '../data/api'
-import './BreedDetail.css'
+import '../styles/BreedDetail.css'
 
 function BreedDetail() {
   const { id } = useParams()

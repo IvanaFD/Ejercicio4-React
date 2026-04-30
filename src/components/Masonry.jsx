@@ -1,5 +1,5 @@
 import PropTypes from 'prop-types'
-import './Masonry.css'
+import '../styles/Masonry.css'
 
 function Masonry({ images }) {
     return (
